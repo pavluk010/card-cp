@@ -1,0 +1,63 @@
+
+
+body {
+    font-family: 'Manrope', sans-serif;
+     margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.card{
+  width: 400px;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+
+.card__bcg{
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.534);
+    border-radius: 16px;
+   padding-top: 20px;
+   padding-left: 20px;
+   padding-right: 20px;
+   padding-bottom: 20px;
+   width: 100%;
+}
+
+
+.card__img{
+width: 400px;
+height: 200px;
+border-radius: 20px;
+}
+
+
+.card__list{
+     list-style: none;
+         padding: 0;
+          font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+}
+
+
+.card__about{
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+}
+
+.card__btn{
+    padding: 20px 20px;
+    border: none;
+    display: block;
+    margin: 0 auto;
+    background-color: aquamarine;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+}
